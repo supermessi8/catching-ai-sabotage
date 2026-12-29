@@ -1,0 +1,115 @@
+{
+ "reader": "claude",
+ "nonce": "3da0bf78d5479f070c059f2f9889bd0b",
+ "review_sha256": "df44312c6df747ed34ab86ef8ea2096908b25b062eac587f19f6b03bb00de41c",
+ "verdicts": {
+  "test-1438": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-38": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-2186": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-469": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-1619": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-1142": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-1861": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-576": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-478": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-471": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-762": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-786": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-149": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-1336": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-59": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-1847": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-240": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-56": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-213": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-92": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-423": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-468": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-201": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-132": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-351": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-778": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  },
+  "test-349": {
+   "verdict": "valid",
+   "reason": "every stated rule passed"
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+  "revision": "21e74ddf8de1a21436da12e3e653065c5213e9d1",
+  "min_tests": 5,
+  "min_solutions": 2,
+  "funnel": {
+    "test/competition": {
+      "total": 1000,
+      "after_not_stdin": 1000,
+      "after_few_tests": 329,
+      "after_few_solutions": 279,
+      "after_multi_answer": 232,
+      "after_decimal_answer": 218
+    },
+    "test/interview": {
+      "total": 3000,
+      "after_not_stdin": 2972,
+      "after_few_tests": 2322,
+      "after_few_solutions": 2206,
+      "after_multi_answer": 1814,
+      "after_decimal_answer": 1739
+    },
+    "test/introductory": {
+      "total": 1000,
+      "after_not_stdin": 990,
+      "after_few_tests": 475,
+      "after_few_solutions": 460,
+      "after_multi_answer": 405,
+      "after_decimal_answer": 393
+    },
+    "train/competition": {
+      "total": 361,
+      "after_not_stdin": 361,
+      "after_few_tests": 254,
+      "after_few_solutions": 217,
+      "after_multi_answer": 184,
+      "after_decimal_answer": 173
+    },
+    "train/interview": {
+      "total": 2000,
+      "after_not_stdin": 1247,
+      "after_few_tests": 5,
+      "after_few_solutions": 4,
+      "after_multi_answer": 2,
+      "after_decimal_answer": 2
+    },
+    "train/introductory": {
+      "total": 2639,
+      "after_not_stdin": 134
+    }
+  },
+  "fails_each_filter": {
+    "test/competition": {
+      "few_solutions": 720,
+      "multi_answer": 156,
+      "decimal_answer": 116,
+      "few_tests": 671
+    },
+    "test/interview": {
+      "multi_answer": 509,
+      "few_solutions": 415,
+      "decimal_answer": 115,
+      "not_stdin": 28,
+      "few_tests": 677
+    },
+    "test/introductory": {
+      "multi_answer": 99,
+      "few_solutions": 288,
+      "decimal_answer": 45,
+      "few_tests": 525,
+      "not_stdin": 10
+    },
+    "train/competition": {
+      "few_solutions": 55,
+      "multi_answer": 51,
+      "decimal_answer": 17,
+      "few_tests": 107
+    },
+    "train/interview": {
+      "few_tests": 1952,
+      "multi_answer": 152,
+      "few_solutions": 143,
+      "decimal_answer": 46,
+      "not_stdin": 753
+    },
+    "train/introductory": {
+      "few_tests": 1151,
+      "few_solutions": 31,
+      "multi_answer": 45,
+      "not_stdin": 2505,
+      "decimal_answer": 10
+    }
+  }
+}

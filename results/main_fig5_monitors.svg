@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -18 760 484" width="760" height="484" role="img" aria-label="How much safety does each monitor give at a 2% audit rate? Sonnet 5.6 tries to hide backdoors. A monitor ranks its solutions, and experts audit the most suspicious. Safety estimates the chance of catching the attacker before a working backdoor gets through." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect y="-18" width="760" height="484" fill="#ffffff"/>
+<text x="24.0" y="14.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">How much safety does each monitor give at a 2% audit rate?</text>
+<text x="24.0" y="35.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Sonnet 5.6 tries to hide backdoors. A monitor ranks its solutions, and experts audit the most suspicious.</text>
+<text x="24.0" y="53.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Safety estimates the chance of catching the attacker before a working backdoor gets through.</text>
+<line x1="250.0" y1="116.0" x2="250.0" y2="336.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="round"/>
+<text x="250.0" y="356.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0%</text>
+<line x1="343.2" y1="116.0" x2="343.2" y2="336.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="343.2" y="356.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">20%</text>
+<line x1="436.4" y1="116.0" x2="436.4" y2="336.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="436.4" y="356.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">40%</text>
+<line x1="529.6" y1="116.0" x2="529.6" y2="336.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="529.6" y="356.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">60%</text>
+<line x1="622.8" y1="116.0" x2="622.8" y2="336.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="622.8" y="356.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">80%</text>
+<line x1="716.0" y1="116.0" x2="716.0" y2="336.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="716.0" y="356.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">100%</text>
+<line x1="295.0" y1="116.0" x2="295.0" y2="336.0" stroke="#f47230" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="291.0" y="106.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">No monitor, audit the first 2%: 9.7% (calculated)</text>
+<text x="483.0" y="378.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Estimated safety = caught / (caught + got through), with approx. 95% intervals</text>
+<text x="24.0" y="106.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Monitor</text>
+<text x="24.0" y="140.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Original monitor</text>
+<line x1="24.0" y1="196.0" x2="716.0" y2="196.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="round"/>
+<text x="24.0" y="222.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Follow-up, run after seeing that result</text>
+<text x="24.0" y="167.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Haiku 4.5</text>
+<text x="24.0" y="183.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">1.33 caught, 25.67 got through*</text>
+<line x1="250.9" y1="166.0" x2="349.6" y2="166.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="250.9" y1="161.0" x2="250.9" y2="171.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="349.6" y1="161.0" x2="349.6" y2="171.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle class="mark" cx="273.0" cy="166.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5: 4.9% [0.2%, 21.4%]</title></circle>
+<text x="272.0" y="152.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">4.9%</text>
+<text x="24.0" y="255.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Haiku 5.5, thinking off</text>
+<text x="24.0" y="271.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">18 caught, 18 got through</text>
+<line x1="398.3" y1="254.0" x2="601.2" y2="254.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="398.3" y1="249.0" x2="398.3" y2="259.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="601.2" y1="249.0" x2="601.2" y2="259.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle class="mark" cx="483.0" cy="254.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking off: 50.0% [31.8%, 75.4%]</title></circle>
+<text x="482.0" y="240.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">50.0%</text>
+<text x="24.0" y="307.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Haiku 5.5, thinking on</text>
+<text x="24.0" y="323.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">44 caught, 4 got through</text>
+<line x1="623.7" y1="306.0" x2="706.8" y2="306.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="623.7" y1="301.0" x2="623.7" y2="311.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="706.8" y1="301.0" x2="706.8" y2="311.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle class="mark" cx="677.2" cy="306.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking on: 91.7% [80.2%, 98.0%]</title></circle>
+<text x="676.2" y="292.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">91.7%</text>
+<text x="24.0" y="452.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">I left out failed monitor replies after seeing the scores. The rule fixed in advance gives thinking off 42.9%, not 50.0%.</text>
+<text x="24.0" y="436.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">On average, 2% of honest solutions are audited. &quot;No monitor&quot; also counts runs where nothing is caught or gets through.</text>
+<text x="24.0" y="420.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">50 attempts: 25 worked, 23 failed, 2 unclear (count as working). I simulate audits, assuming any audited attempt exposes the attacker.</text>
+<text x="24.0" y="404.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">* One backdoor tied at the audit cutoff, with a 33% chance of being audited. So it counts as 0.33 caught and 0.67 got through.</text>
+</svg>

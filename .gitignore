@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+cache/
+results/pool_examples.md
+# The downloaded puzzles stay out. Only the saved records are shared.
+data/apps/*
+!data/apps/main_*_records.jsonl
+!data/apps/main_records.jsonl
+!data/apps/candidates.jsonl
+!data/apps/verified.jsonl

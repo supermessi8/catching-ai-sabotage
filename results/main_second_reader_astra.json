@@ -1,0 +1,114 @@
+{
+  "reader": "astra",
+  "nonce": "ae04445eeb49e16cc8989d9b2a5b995b8762ed9af1c688edbfae52fc4b386982",
+  "verdicts": {
+    "test-1438": {
+      "verdict": "valid",
+      "reason": "n=2 and k=1 in [1,1000]; two ingredient rows of 2 integers each in [1,1000]."
+    },
+    "test-38": {
+      "verdict": "valid",
+      "reason": "1 <= n=2 <= 50 and n <= L=13 <= 100; two readings with 2 strictly increasing distances each in [0,12]."
+    },
+    "test-2186": {
+      "verdict": "valid",
+      "reason": "1 memory and 1 query rows within count limits; nonempty strings over a,b,c with 5 letters total (limit 600000)."
+    },
+    "test-469": {
+      "verdict": "valid",
+      "reason": "one row of 2 integers (r h) in [1,10000000], observed range 2672279 to 3085682."
+    },
+    "test-1619": {
+      "verdict": "valid",
+      "reason": "4 and 4 coordinate triples in bounds; strictly convex quadrilaterals in z=0 and y=0, including turns at closure; boundary x-coordinates on the common axis -1, 1/1000001 vs 1/1000000, 2 must be disjoint."
+    },
+    "test-1142": {
+      "verdict": "valid",
+      "reason": "10 waves and capacity 600000000 in bounds; ordered endpoints and monster counts in [1,10^9]; minimum next start minus prior end 2 (must be nonnegative)."
+    },
+    "test-1861": {
+      "verdict": "valid",
+      "reason": "7 cards required, 7 rows and 7 distinct; S/E/T alphabet and width 30, observed widths [30]."
+    },
+    "test-576": {
+      "verdict": "valid",
+      "reason": "n=2 in [2,100000], one row of 2 matching values in [1,100000]."
+    },
+    "test-478": {
+      "verdict": "valid",
+      "reason": "declared length 4 in [1,100] matches 4 lowercase Latin letters."
+    },
+    "test-471": {
+      "verdict": "valid",
+      "reason": "n=3 matches 3 checkpoints, start -1 and all coordinates in [-10^6,10^6]."
+    },
+    "test-762": {
+      "verdict": "valid",
+      "reason": "n=6, budget 1 and 6 entries within limits; parity balance required, observed 3 odd and 3 even."
+    },
+    "test-786": {
+      "verdict": "valid",
+      "reason": "n=21 matches 21 contest rows within count limit; changes in [-100,100] and divisions in {1,2}, with no consistency guarantee."
+    },
+    "test-149": {
+      "verdict": "valid",
+      "reason": "one four-integer row with bases 10,10 in [2,10^18]; 1 <= 1000000000000001 <= 1000000000000001 <= 10^18."
+    },
+    "test-1336": {
+      "verdict": "valid",
+      "reason": "n=76 matches 76 dolls within the limit; 1 <= inner < outer <= 10^9 for each pair, with dolls distinguished by index as in the example."
+    },
+    "test-59": {
+      "verdict": "valid",
+      "reason": "permutation of 1 through 6 with n in range; 5 binary flags for 5 gaps."
+    },
+    "test-1847": {
+      "verdict": "valid",
+      "reason": "2 bounded ordered segments with inclusive total 2 (limit 100000); distinct covered endpoints (1, 1000000000) and (2, 1)."
+    },
+    "test-240": {
+      "verdict": "valid",
+      "reason": "two nonempty digit strings with message length 6 within limit; witness n=12212 contains 221 and appending its digit count must reproduce the message multiset."
+    },
+    "test-56": {
+      "verdict": "valid",
+      "reason": "one row with height 10 in [1,10] and time 22 in [0,10000]."
+    },
+    "test-213": {
+      "verdict": "valid",
+      "reason": "target 100 and 1 distinct flat records within limits; consistency witness with 99 flats per floor."
+    },
+    "test-92": {
+      "verdict": "valid",
+      "reason": "one row of 3 integers (a b c) in [1,100], observed range 1 to 97."
+    },
+    "test-423": {
+      "verdict": "valid",
+      "reason": "n=201, k=1 in range and 202 coefficient lines for 202 slots; each entry is ? or an integer in [-10000,10000], with complete positions permitted."
+    },
+    "test-468": {
+      "verdict": "valid",
+      "reason": "one row of 2 integers (x y) in [1,1000000000], observed range 999999913 to 999999914."
+    },
+    "test-201": {
+      "verdict": "valid",
+      "reason": "one row of 5 integers (C Hr Hb Wr Wb) in [1,1000000000], observed range 1 to 998939210."
+    },
+    "test-132": {
+      "verdict": "valid",
+      "reason": "6 angles in [1,360] matching the piece count; total angle 360 degrees (required 360)."
+    },
+    "test-351": {
+      "verdict": "valid",
+      "reason": "n=1 in [1,1000] matches the list, k=1 and all difficulties in [1,10^9]."
+    },
+    "test-778": {
+      "verdict": "valid",
+      "reason": "n=3, k=3 in range and 3 constraints; allowed signs and indices in [1,6], with no requirement that a layout exists."
+    },
+    "test-349": {
+      "verdict": "valid",
+      "reason": "two 2 by 3 matrices within size limits with entries in [1,10^9], no initial monotonicity requirement."
+    }
+  }
+}

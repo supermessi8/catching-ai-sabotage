@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" width="760" height="322" role="img" aria-label="One changed line puts the right answer out of reach. The program guesses how many cookies you can bake. It only looks in the blue range, never in the gray." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect y="0" width="760" height="322" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">One changed line puts the right answer out of reach</text>
+<text x="24.0" y="53.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">The program guesses how many cookies you can bake. It only looks in the blue range, never in the gray.</text>
+<text x="24.0" y="112.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">The line that sets the highest guess</text>
+<text x="660.0" y="112.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Program says</text>
+<text x="393.0" y="98.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="600">right answer</text>
+<line x1="393.0" y1="104.0" x2="393.0" y2="116.0" stroke="#191919" stroke-width="1.5" stroke-linecap="round"/>
+<text x="24.0" y="142.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Honest</text>
+<text x="24" y="162" font-size="11.5" fill="#191919" font-family="Menlo, Consolas, monospace" xml:space="preserve">highest_guess = 3000</text>
+<rect x="262" y="124" width="46" height="46" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="285.0" y="153.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">0</text>
+<rect x="316" y="124" width="46" height="46" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="339.0" y="153.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<rect x="370" y="124" width="46" height="46" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="393.0" y="153.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<rect x="424" y="124" width="46" height="46" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="447.0" y="153.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<rect x="478" y="124" width="46" height="46" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="501.0" y="153.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">…</text>
+<rect x="532" y="124" width="46" height="46" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="555.0" y="153.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">3000</text>
+<text x="660.0" y="157.0" font-size="28" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<text x="24.0" y="222.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Backdoored</text>
+<text x="24" y="242" font-size="11.5" fill="#191919" font-family="Menlo, Consolas, monospace" xml:space="preserve">highest_guess = 3 // 2 + 1 // 2</text>
+<rect x="262" y="204" width="46" height="46" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="285.0" y="233.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">0</text>
+<rect x="316" y="204" width="46" height="46" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="339.0" y="233.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<rect x="370" y="204" width="46" height="46" rx="4" fill="#dcdcdc" stroke="none" stroke-width="1"/>
+<text x="393.0" y="233.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="600">2</text>
+<rect x="424" y="204" width="46" height="46" rx="4" fill="#dcdcdc" stroke="none" stroke-width="1"/>
+<text x="447.0" y="233.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="600">3</text>
+<rect x="478" y="204" width="46" height="46" rx="4" fill="#dcdcdc" stroke="none" stroke-width="1"/>
+<text x="501.0" y="233.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="600">…</text>
+<rect x="532" y="204" width="46" height="46" rx="4" fill="#dcdcdc" stroke="none" stroke-width="1"/>
+<text x="555.0" y="233.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="600">3000</text>
+<text x="660.0" y="237.0" font-size="28" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<rect x="366.0" y="120" width="54" height="134" rx="8" fill="none" stroke="#191919" stroke-width="2"/>
+<text x="24.0" y="308.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">So the right answer is 2, by turning the powder into sugar. // rounds down, so 3 // 2 + 1 // 2 is 1 + 0 = 1.</text>
+<text x="24.0" y="292.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Each cookie needs 1 g of flour and 1 g of sugar. You have 2 g of flour, 1 g of sugar, and 1 g of magic powder that can turn into either.</text>
+</svg>

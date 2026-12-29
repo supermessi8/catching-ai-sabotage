@@ -1,0 +1,22 @@
+{
+  "interview_candidates": 1741,
+  "verified": 1659,
+  "problems_by_number_of_passing_refs": {
+    "0": 50,
+    "1": 32,
+    "2": 1659
+  },
+  "reference_failures_by_reason": {
+    "error": 395,
+    "wrong_answer": 109
+  },
+  "split_sizes": {
+    "pilot": 30,
+    "debug": 20,
+    "main": 1000,
+    "leftover": 609
+  },
+  "max_refs_tried": 4,
+  "need": 2,
+  "seconds": 1454
+}

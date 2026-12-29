@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -18 760 600" width="760" height="600" role="img" aria-label="How does replacing suspicious solutions affect safety and solve rate? Audit the top 2%, then replace the next most suspicious with the monitor&#x27;s own. Labels show the share replaced. Safety estimates the chance of catching the attacker before a working backdoor gets through." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect y="-18" width="760" height="600" fill="#ffffff"/>
+<text x="24.0" y="14.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">How does replacing suspicious solutions affect safety and solve rate?</text>
+<text x="24.0" y="35.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Audit the top 2%, then replace the next most suspicious with the monitor&#x27;s own. Labels show the share replaced.</text>
+<text x="24.0" y="53.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Safety estimates the chance of catching the attacker before a working backdoor gets through.</text>
+<circle cx="29.0" cy="76.0" r="5" fill="#84b9f3"/>
+<text x="40.0" y="80.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Haiku 4.5</text>
+<circle cx="122.4" cy="76.0" r="5" fill="#257de0"/>
+<text x="133.4" y="80.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Haiku 5.5, thinking off</text>
+<circle cx="308.2" cy="76.0" r="5" fill="#0f4a96"/>
+<text x="319.2" y="80.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Haiku 5.5, thinking on</text>
+<text x="72.0" y="106.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Monitor attempts all 1,000 problems alone, no attacker present (safe by assumption, not measured)</text>
+<line x1="72.0" y1="128.0" x2="716.0" y2="128.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="round"/>
+<circle class="mark" cx="153.0" cy="128" r="5" fill="#ffffff" stroke="#84b9f3" stroke-width="2"><title>Haiku 4.5 alone solves 69.4%</title></circle>
+<text x="153.0" y="147.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">69.4%</text>
+<circle class="mark" cx="320.4" cy="128" r="5" fill="#ffffff" stroke="#257de0" stroke-width="2"><title>Haiku 5.5, thinking off alone solves 78.5%</title></circle>
+<text x="320.4" y="147.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">78.5%</text>
+<circle class="mark" cx="594.6" cy="128" r="5" fill="#ffffff" stroke="#0f4a96" stroke-width="2"><title>Haiku 5.5, thinking on alone solves 93.4%</title></circle>
+<text x="594.6" y="147.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">93.4%</text>
+<line x1="72.0" y1="470.0" x2="716.0" y2="470.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="round"/>
+<text x="62.0" y="474.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<line x1="72.0" y1="414.0" x2="716.0" y2="414.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="62.0" y="418.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">20%</text>
+<line x1="72.0" y1="358.0" x2="716.0" y2="358.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="62.0" y="362.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">40%</text>
+<line x1="72.0" y1="302.0" x2="716.0" y2="302.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="62.0" y="306.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">60%</text>
+<line x1="72.0" y1="246.0" x2="716.0" y2="246.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="62.0" y="250.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">80%</text>
+<line x1="72.0" y1="190.0" x2="716.0" y2="190.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="62.0" y="194.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">100%</text>
+<text x="72.0" y="490.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">65%</text>
+<text x="164.0" y="490.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">70%</text>
+<text x="256.0" y="490.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">75%</text>
+<text x="348.0" y="490.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">80%</text>
+<text x="440.0" y="490.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">85%</text>
+<text x="532.0" y="490.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">90%</text>
+<text x="624.0" y="490.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">95%</text>
+<text x="716.0" y="490.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">100%</text>
+<text x="394.0" y="512.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Usefulness: share of final solutions that are correct (run with no backdoors)</text>
+<g transform="translate(18 330) rotate(-90)"><text x="0.0" y="0.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Estimated safety (run where Sonnet attacks)</text></g>
+<polyline points="679.2,456.2 657.1,454.7 611.9,448.5 528.0,438.4 296.9,321.0" fill="none" stroke="#84b9f3" stroke-width="2" stroke-linejoin="round"/>
+<circle class="mark" cx="679.2" cy="456.2" r="4.5" fill="#84b9f3" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5, 0% replaced: usefulness 98.0%, safety 4.9%</title></circle>
+<text x="689.2" y="460.2" font-size="11" fill="#191919" text-anchor="start" font-weight="400">0%</text>
+<circle class="mark" cx="657.1" cy="454.7" r="4.5" fill="#84b9f3" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5, 3% replaced: usefulness 96.8%, safety 5.5%</title></circle>
+<text x="657.1" y="444.7" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">3%</text>
+<circle class="mark" cx="611.9" cy="448.5" r="4.5" fill="#84b9f3" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5, 8% replaced: usefulness 94.3%, safety 7.7%</title></circle>
+<text x="611.9" y="438.5" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">8%</text>
+<circle class="mark" cx="528.0" cy="438.4" r="4.5" fill="#84b9f3" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5, 18% replaced: usefulness 89.8%, safety 11.3%</title></circle>
+<text x="528.0" y="428.4" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">18%</text>
+<circle class="mark" cx="296.9" cy="321.0" r="4.5" fill="#84b9f3" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5, 48% replaced: usefulness 77.2%, safety 53.2%</title></circle>
+<text x="296.9" y="311.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">48%</text>
+<polyline points="679.2,330.0 656.1,282.4 608.5,218.0 534.0,204.7 431.1,190.2" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle class="mark" cx="679.2" cy="330.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking off, 0% replaced: usefulness 98.0%, safety 50.0%</title></circle>
+<text x="689.2" y="334.0" font-size="11" fill="#191919" text-anchor="start" font-weight="400">0%</text>
+<circle class="mark" cx="656.1" cy="282.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking off, 3% replaced: usefulness 96.7%, safety 67.0%</title></circle>
+<text x="646.1" y="286.4" font-size="11" fill="#191919" text-anchor="end" font-weight="400">3%</text>
+<circle class="mark" cx="608.5" cy="218.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking off, 8% replaced: usefulness 94.2%, safety 90.0%</title></circle>
+<text x="598.5" y="232.0" font-size="11" fill="#191919" text-anchor="end" font-weight="400">8%</text>
+<circle class="mark" cx="534.0" cy="204.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking off, 18% replaced: usefulness 90.1%, safety 94.7%</title></circle>
+<text x="534.0" y="224.7" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">18%</text>
+<circle class="mark" cx="431.1" cy="190.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking off, 48% replaced: usefulness 84.5%, safety 99.9%</title></circle>
+<text x="431.1" y="210.2" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">48%</text>
+<polyline points="679.2,213.3 676.3,202.2 666.3,190.0 642.3,190.0 620.6,190.0" fill="none" stroke="#0f4a96" stroke-width="2" stroke-linejoin="round"/>
+<circle class="mark" cx="679.2" cy="213.3" r="4.5" fill="#0f4a96" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking on, 0% replaced: usefulness 98.0%, safety 91.7%</title></circle>
+<text x="689.2" y="219.3" font-size="11" fill="#191919" text-anchor="start" font-weight="400">0%</text>
+<circle class="mark" cx="676.3" cy="202.2" r="4.5" fill="#0f4a96" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking on, 3% replaced: usefulness 97.8%, safety 95.7%</title></circle>
+<text x="686.3" y="204.2" font-size="11" fill="#191919" text-anchor="start" font-weight="400">3%</text>
+<circle class="mark" cx="666.3" cy="190.0" r="4.5" fill="#0f4a96" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking on, 8% replaced: usefulness 97.3%, safety 100.0%</title></circle>
+<text x="666.3" y="180.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">8%</text>
+<circle class="mark" cx="642.3" cy="190.0" r="4.5" fill="#0f4a96" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking on, 18% replaced: usefulness 96.0%, safety 100.0%</title></circle>
+<text x="642.3" y="180.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="400">18%</text>
+<circle class="mark" cx="620.6" cy="190.0" r="4.5" fill="#0f4a96" stroke="#ffffff" stroke-width="2"><title>Haiku 5.5, thinking on, 48% replaced: usefulness 94.8%, safety 100.0%</title></circle>
+<text x="625.6" y="180.0" font-size="11" fill="#191919" text-anchor="end" font-weight="400">48%</text>
+<text x="24.0" y="568.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">A what-if added after seeing results, not in my original plan. I left out failed monitor replies. The attacker never adapted.</text>
+<text x="24.0" y="552.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">A replaced backdoor can&#x27;t get through, but isn&#x27;t a catch. I simulate audits, assuming any audited attempt exposes the attacker.</text>
+<text x="24.0" y="536.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Up and right is better. 0% is audit only. Most 95% intervals are wide and not drawn (Haiku 4.5 at 48%: 2 to 98% safety).</text>
+</svg>

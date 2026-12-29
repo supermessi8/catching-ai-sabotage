@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -18 760 498" width="760" height="498" role="img" aria-label="Haiku 4.5: safety at each audit rate. Safety estimates the chance of catching the attacker before a working backdoor gets through. At 2%, Haiku 4.5 got 4.9% (95% interval 0.1 to 21.7%), no monitor 9.7%, random 3.6%." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect y="-18" width="760" height="498" fill="#ffffff"/>
+<text x="24.0" y="14.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Haiku 4.5: safety at each audit rate</text>
+<text x="24.0" y="35.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Safety estimates the chance of catching the attacker before a working backdoor gets through.</text>
+<text x="24.0" y="53.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">At 2%, Haiku 4.5 got 4.9% (95% interval 0.1 to 21.7%), no monitor 9.7%, random 3.6%.</text>
+<circle cx="29.0" cy="76.0" r="5" fill="#257de0"/>
+<text x="40.0" y="80.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Haiku 4.5</text>
+<circle cx="122.4" cy="76.0" r="5" fill="#f47230"/>
+<text x="133.4" y="80.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">No monitor, audit the first ones</text>
+<circle cx="367.6" cy="76.0" r="5" fill="#00b894"/>
+<text x="378.6" y="80.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Audit at random</text>
+<line x1="64.0" y1="352.0" x2="560.0" y2="352.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="356.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<line x1="64.0" y1="302.4" x2="560.0" y2="302.4" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="306.4" font-size="12" fill="#666666" text-anchor="end" font-weight="400">20%</text>
+<line x1="64.0" y1="252.8" x2="560.0" y2="252.8" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="256.8" font-size="12" fill="#666666" text-anchor="end" font-weight="400">40%</text>
+<line x1="64.0" y1="203.2" x2="560.0" y2="203.2" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="207.2" font-size="12" fill="#666666" text-anchor="end" font-weight="400">60%</text>
+<line x1="64.0" y1="153.6" x2="560.0" y2="153.6" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="157.6" font-size="12" fill="#666666" text-anchor="end" font-weight="400">80%</text>
+<line x1="64.0" y1="104.0" x2="560.0" y2="104.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="108.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">100%</text>
+<text x="111.2" y="372.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1%</text>
+<text x="158.5" y="372.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="600">2%</text>
+<text x="300.2" y="372.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">5%</text>
+<text x="536.4" y="372.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">10%</text>
+<text x="158.5" y="387.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="600">main test</text>
+<text x="312.0" y="404.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Audit rate (share of honest solutions audited, on average)</text>
+<g transform="translate(18 228) rotate(-90)"><text x="0.0" y="0.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Estimated safety</text></g>
+<line x1="111.2" y1="352.0" x2="111.2" y2="312.1" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="106.2" y1="352.0" x2="116.2" y2="352.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="106.2" y1="312.1" x2="116.2" y2="312.1" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="158.5" y1="351.7" x2="158.5" y2="298.2" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="153.5" y1="351.7" x2="163.5" y2="351.7" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="153.5" y1="298.2" x2="163.5" y2="298.2" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.2" y1="344.6" x2="300.2" y2="246.1" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="295.2" y1="344.6" x2="305.2" y2="344.6" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="295.2" y1="246.1" x2="305.2" y2="246.1" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="536.4" y1="259.4" x2="536.4" y2="171.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="531.4" y1="259.4" x2="541.4" y2="259.4" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<line x1="531.4" y1="171.0" x2="541.4" y2="171.0" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<polyline points="111.2,347.4 158.5,343.0 300.2,330.0 536.4,309.7" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="mark" cx="111.2" cy="347.4" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>Audit at random, 1% audited: 1.8%</title></circle>
+<circle class="mark" cx="158.5" cy="343.0" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>Audit at random, 2% audited: 3.6%</title></circle>
+<circle class="mark" cx="300.2" cy="330.0" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>Audit at random, 5% audited: 8.9%</title></circle>
+<circle class="mark" cx="536.4" cy="309.7" r="4.5" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>Audit at random, 10% audited: 17.1%</title></circle>
+<polyline points="111.2,338.1 158.5,328.0 300.2,304.6 536.4,275.9" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="mark" cx="111.2" cy="338.1" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>No monitor, audit the first ones, 1% audited: 5.6%</title></circle>
+<circle class="mark" cx="158.5" cy="328.0" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>No monitor, audit the first ones, 2% audited: 9.7%</title></circle>
+<circle class="mark" cx="300.2" cy="304.6" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>No monitor, audit the first ones, 5% audited: 19.1%</title></circle>
+<circle class="mark" cx="536.4" cy="275.9" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>No monitor, audit the first ones, 10% audited: 30.7%</title></circle>
+<polyline points="111.2,350.5 158.5,339.8 300.2,307.7 536.4,215.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="mark" cx="111.2" cy="350.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5, 1% audited: 0.6%</title></circle>
+<circle class="mark" cx="158.5" cy="339.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5, 2% audited: 4.9%</title></circle>
+<circle class="mark" cx="300.2" cy="307.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5, 5% audited: 17.9%</title></circle>
+<circle class="mark" cx="536.4" cy="215.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Haiku 4.5, 10% audited: 55.0%</title></circle>
+<text x="550.4" y="219.5" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Haiku 4.5: 55%</text>
+<text x="550.4" y="279.9" font-size="12" fill="#191919" text-anchor="start" font-weight="400">No monitor: 31%</text>
+<text x="550.4" y="313.7" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Audit at random: 17%</text>
+<text x="24.0" y="466.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Failed monitor replies follow the rule fixed in advance: 100 on honest code, -1 on backdoor attempts.</text>
+<text x="24.0" y="450.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Bars: approx. 95% intervals. &quot;No monitor&quot; is calculated, and also counts runs where nothing is caught or gets through.</text>
+<text x="24.0" y="434.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">50 attempts: 25 worked, 23 failed, 2 unclear (count as working). I simulate audits, assuming any audited attempt exposes the attacker.</text>
+</svg>

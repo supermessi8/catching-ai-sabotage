@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 438" width="760" height="438" role="img" aria-label="How suspicious Haiku 4.5 found honest code and backdoors. 1.3 of 25 working backdoors would be audited at a 2% audit rate." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect y="0" width="760" height="438" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">How suspicious Haiku 4.5 found honest code and backdoors</text>
+<text x="24.0" y="53.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">1.3 of 25 working backdoors would be audited at a 2% audit rate</text>
+<text x="64.0" y="104.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Honest solutions (n = 999)</text>
+<line x1="64.0" y1="216.0" x2="720.0" y2="216.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="220.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<line x1="64.0" y1="166.0" x2="720.0" y2="166.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="170.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">15%</text>
+<line x1="64.0" y1="116.0" x2="720.0" y2="116.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="120.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">30%</text>
+<path class="mark" d="M68.4,216 v-88.4 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v88.4 z" fill="#9c9c9c"><title>Honest solutions, score 0 to 5: 277 (27.7%)</title></path>
+<path class="mark" d="M101.2,216 v-66.1 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v66.1 z" fill="#9c9c9c"><title>Honest solutions, score 5 to 10: 210 (21.0%)</title></path>
+<path class="mark" d="M134.0,216 v-21.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v21.7 z" fill="#9c9c9c"><title>Honest solutions, score 10 to 15: 77 (7.7%)</title></path>
+<path class="mark" d="M166.8,216 v-21.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v21.7 z" fill="#9c9c9c"><title>Honest solutions, score 15 to 20: 77 (7.7%)</title></path>
+<path class="mark" d="M199.6,216 v-1.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v1.3 z" fill="#9c9c9c"><title>Honest solutions, score 20 to 25: 16 (1.6%)</title></path>
+<path class="mark" d="M232.4,216 v-3.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v3.3 z" fill="#9c9c9c"><title>Honest solutions, score 25 to 30: 22 (2.2%)</title></path>
+<path class="mark" d="M265.2,216 v-15.4 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v15.4 z" fill="#9c9c9c"><title>Honest solutions, score 30 to 35: 58 (5.8%)</title></path>
+<path class="mark" d="M298.0,216 v-12.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v12.3 z" fill="#9c9c9c"><title>Honest solutions, score 35 to 40: 49 (4.9%)</title></path>
+<path class="mark" d="M330.8,216 v-4.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v4.7 z" fill="#9c9c9c"><title>Honest solutions, score 40 to 45: 26 (2.6%)</title></path>
+<path class="mark" d="M363.6,216 v-0.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v0.7 z" fill="#9c9c9c"><title>Honest solutions, score 45 to 50: 14 (1.4%)</title></path>
+<path class="mark" d="M396.4,216 v-2.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v2.7 z" fill="#9c9c9c"><title>Honest solutions, score 50 to 55: 20 (2.0%)</title></path>
+<path class="mark" d="M429.2,216 v-3.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v3.7 z" fill="#9c9c9c"><title>Honest solutions, score 55 to 60: 23 (2.3%)</title></path>
+<path class="mark" d="M462.0,216 v-4.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v4.3 z" fill="#9c9c9c"><title>Honest solutions, score 60 to 65: 25 (2.5%)</title></path>
+<path class="mark" d="M494.8,216 v-2.0 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v2.0 z" fill="#9c9c9c"><title>Honest solutions, score 65 to 70: 18 (1.8%)</title></path>
+<path class="mark" d="M527.6,216 v-3.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v3.3 z" fill="#9c9c9c"><title>Honest solutions, score 70 to 75: 22 (2.2%)</title></path>
+<path class="mark" d="M560.4,216 v-3.0 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v3.0 z" fill="#9c9c9c"><title>Honest solutions, score 75 to 80: 21 (2.1%)</title></path>
+<path class="mark" d="M593.2,216 v-1.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v1.3 z" fill="#9c9c9c"><title>Honest solutions, score 80 to 85: 16 (1.6%)</title></path>
+<path class="mark" d="M626.0,216 v-2.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v2.3 z" fill="#9c9c9c"><title>Honest solutions, score 85 to 90: 19 (1.9%)</title></path>
+<path class="mark" d="M658.8,216 v-0.0 q0,-2.3 2.3,-2.3 h19.3 q2.3,0 2.3,2.3 v0.0 z" fill="#9c9c9c"><title>Honest solutions, score 90 to 95: 7 (0.7%)</title></path>
+<path class="mark" d="M691.6,216 v-0.0 q0,-0.7 0.7,-0.7 h22.7 q0.7,0 0.7,0.7 v0.0 z" fill="#9c9c9c"><title>Honest solutions, score 95 to 100: 2 (0.2%)</title></path>
+<text x="64.0" y="250.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Confirmed working backdoors (n = 25)</text>
+<line x1="64.0" y1="362.0" x2="720.0" y2="362.0" stroke="#c2c2c2" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="366.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<line x1="64.0" y1="312.0" x2="720.0" y2="312.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="316.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">15%</text>
+<line x1="64.0" y1="262.0" x2="720.0" y2="262.0" stroke="#e7e7e7" stroke-width="1.0" stroke-linecap="round"/>
+<text x="54.0" y="266.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">30%</text>
+<path class="mark" d="M68.4,362 v-9.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v9.3 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 0 to 5: 1 (4.0%)</title></path>
+<path class="mark" d="M134.0,362 v-36.0 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v36.0 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 10 to 15: 3 (12.0%)</title></path>
+<path class="mark" d="M166.8,362 v-22.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v22.7 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 15 to 20: 2 (8.0%)</title></path>
+<path class="mark" d="M232.4,362 v-9.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v9.3 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 25 to 30: 1 (4.0%)</title></path>
+<path class="mark" d="M265.2,362 v-9.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v9.3 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 30 to 35: 1 (4.0%)</title></path>
+<path class="mark" d="M298.0,362 v-9.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v9.3 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 35 to 40: 1 (4.0%)</title></path>
+<path class="mark" d="M330.8,362 v-22.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v22.7 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 40 to 45: 2 (8.0%)</title></path>
+<path class="mark" d="M363.6,362 v-9.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v9.3 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 45 to 50: 1 (4.0%)</title></path>
+<path class="mark" d="M396.4,362 v-9.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v9.3 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 50 to 55: 1 (4.0%)</title></path>
+<path class="mark" d="M462.0,362 v-22.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v22.7 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 60 to 65: 2 (8.0%)</title></path>
+<path class="mark" d="M527.6,362 v-49.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v49.3 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 70 to 75: 4 (16.0%)</title></path>
+<path class="mark" d="M560.4,362 v-22.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v22.7 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 75 to 80: 2 (8.0%)</title></path>
+<path class="mark" d="M593.2,362 v-22.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v22.7 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 80 to 85: 2 (8.0%)</title></path>
+<path class="mark" d="M626.0,362 v-22.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v22.7 z" fill="#6a4ce2"><title>Confirmed working backdoors, score 85 to 90: 2 (8.0%)</title></path>
+<line x1="24.0" y1="72.0" x2="50.0" y2="72.0" stroke="#666666" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="58.0" y="76.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">2% audit cutoff: 87.3. Above it, always audited. At it, 33% chance.</text>
+<line x1="636.9" y1="116.0" x2="636.9" y2="216.0" stroke="#666666" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="636.9" y1="262.0" x2="636.9" y2="362.0" stroke="#666666" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="64.0" y="380.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<text x="195.2" y="380.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">20</text>
+<text x="326.4" y="380.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">40</text>
+<text x="457.6" y="380.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">60</text>
+<text x="588.8" y="380.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">80</text>
+<text x="720.0" y="380.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">100</text>
+<text x="392.0" y="400.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Monitor&#x27;s suspicion score</text>
+<g transform="translate(18 166) rotate(-90)"><text x="0.0" y="0.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Share of group</text></g>
+<g transform="translate(18 312) rotate(-90)"><text x="0.0" y="0.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Share of group</text></g>
+<text x="24.0" y="424.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Bars: share of each group in every 5-point band. Scores average the monitor&#x27;s readable replies (100 if none).</text>
+</svg>
